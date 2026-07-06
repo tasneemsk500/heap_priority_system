@@ -2,12 +2,13 @@
 Implemented a Feline Triage &amp; Adoption Priority System using heap data structure
 
 Objective:
-
-• Array-based binary heap with mode-dependent comparator.
-• Priority-based extraction using a unified service command.
-• Key recomputation + O(n) heapify on mode changes.
-• Heap-based priority queue with linear search for name-based updates and removals.
-• Clean dynamic memory management and deterministic output formatting.
+<ul>
+<li>• Array-based binary heap with mode-dependent comparator.</li>
+<li>• Priority-based extraction using a unified service command.</li>
+<li>• Key recomputation + O(n) heapify on mode changes.</li>
+<li>• Heap-based priority queue with linear search for name-based updates and removals.</li>
+<li>• Clean dynamic memory management and deterministic output formatting.</li>
+</ul>
 
 Background Story
 Welcome to The Scratching Post, the largest feline triage and adoption center in Mew York City. From
