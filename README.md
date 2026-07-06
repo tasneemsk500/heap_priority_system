@@ -39,10 +39,13 @@ Runtime: <br>
   <li>Remove by name: O(n)</li>
   <li>Serve: O(log n)</li>
   <li>Mode / Featured change: O(n)</li>
+  <li>PRINT k: O(k log n) using a temporary heap</li>
+  <li>n ≤ approximately 5,000 cats</li>
 </ul>
-• PRINT k: O(k log n) using a temporary heap
-• n ≤ approximately 5,000 cats
-Memory:
-• All strings are dynamically allocated with only the required space needed
-• Free all dynamically allocated memory (cats, strings, heap, featured breed)
-• No memory leaks permitted
+<br>
+Memory: <br>
+<ul>
+  <li>All strings are dynamically allocated with only the required space needed</li>
+  <li>Free all dynamically allocated memory (cats, strings, heap, featured breed)</li>
+  <li>No memory leaks permitted</li>
+</ul>
